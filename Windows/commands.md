@@ -3,12 +3,12 @@
 
 ### Powershell
 ```bash
-cd "C:\Users\19x10\Desktop\Java2Bedrock-Realsm\Windows"
+cd "C:\Users\*username*\*place*\Java2Bedrock\Windows"
 .\src\build.bat
 ```
 
 ### Cmd (Command Prompt)
 ```bash
-cd /d "C:\Users\19x10\Desktop\Java2Bedrock-Realsm\Windows"
+cd /d "C:\Users\*username*\*place*\Java2Bedrock\Windows"
 src\build.bat
 ```
