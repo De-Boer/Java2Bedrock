@@ -1,0 +1,4 @@
+name: Java2Bedrock
+author: Java2Bedrock
+version: "1.0"
+main: NoncePlugin
