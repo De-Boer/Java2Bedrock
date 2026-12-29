@@ -1,9 +1,10 @@
-## Linux Commands 
+## Linux Commands (Ubuntu or Debian)
 - Build the .run from the src (source code)
 
 ### Terminal
 ```bash
-cd "/mnt/c/Users/*username*/*place*/Java2Bedrock/Linux"
-sudo apt update && sudo apt install -y openjdk-21-jdk curl
+sudo apt update && sudo apt install -y openjdk-21-jdk curl git
+git clone https://github.com/De-Boer/Java2Bedrock.git
+cd Java2Bedrock/Linux
 bash src/build.sh
 ```
